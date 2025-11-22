@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": "../OneDrive/Desktop/python"
+		},
+		{
+			"path": "../OneDrive/Desktop/vs code"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "vs code"
+	}
+}
